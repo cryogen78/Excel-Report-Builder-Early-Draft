@@ -1,0 +1,8 @@
+node_modules/
+build/
+dist/
+generated/
+uploads/
+*.exe
+*.zip
+*.log
